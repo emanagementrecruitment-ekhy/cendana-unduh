@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unduh Aplikasi Cendana</title>
+  <meta name="description" content="Unduh aplikasi Cendana Management untuk Android, iPhone, dan laptop." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#050F28" />
+  <style>
+    :root {
+      --dasar: #050F28;
+      --dasar-2: #0A1B42;
+      --kaca: rgba(255, 255, 255, 0.07);
+      --garis: rgba(255, 255, 255, 0.14);
+      --teks: #EAF0FF;
+      --redup: #A9B6D6;
+      --emas: #E8C872;
+      --emas-tua: #B8923A;
+      --fokus: #FFFFFF;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--teks);
+      background:
+        radial-gradient(900px 500px at 85% -10%, rgba(232, 200, 114, 0.16), transparent 60%),
+        radial-gradient(700px 500px at -10% 110%, rgba(60, 110, 255, 0.18), transparent 60%),
+        var(--dasar);
+      line-height: 1.6;
+    }
+    main { max-width: 960px; margin: 0 auto; padding: 56px 16px 40px; }
+    header { margin-bottom: 40px; max-width: 620px; }
+    h1 { margin: 0 0 12px; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; letter-spacing: -0.02em; font-weight: 700; }
+    header p { margin: 0; color: var(--redup); font-size: 1.05rem; }
+    .kartu-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .kartu {
+      display: flex; flex-direction: column; gap: 12px;
+      padding: 24px;
+      background: var(--kaca);
+      border: 1px solid var(--garis);
+      border-radius: 20px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .kartu h2 { margin: 0; font-size: 1.25rem; }
+    .kartu p { margin: 0; color: var(--redup); font-size: 0.95rem; }
+    .kartu ol { margin: 0; padding-left: 20px; color: var(--redup); font-size: 0.92rem; }
+    .kartu li + li { margin-top: 4px; }
+    .spasi { flex: 1; }
+    .tombol {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 48px; padding: 0 20px;
+      border-radius: 14px;
+      font-weight: 600; font-size: 1rem; text-decoration: none;
+      color: #1A1304;
+      background: linear-gradient(180deg, var(--emas), var(--emas-tua));
+      border: 0;
+    }
+    .tombol:hover { filter: brightness(1.08); }
+    .tombol.sekunder { color: var(--teks); background: transparent; border: 1px solid var(--garis); }
+    .tombol.sekunder:hover { background: var(--kaca); filter: none; }
+    a:focus-visible { outline: 3px solid var(--fokus); outline-offset: 3px; }
+    .info { margin-top: 32px; padding: 20px 24px; border-radius: 16px; border: 1px solid var(--garis); background: rgba(255, 255, 255, 0.04); color: var(--redup); font-size: 0.92rem; }
+    .info strong { color: var(--teks); }
+    code { font-family: Consolas, "Courier New", monospace; font-size: 0.82rem; word-break: break-all; color: var(--teks); }
+    footer { margin-top: 32px; color: var(--redup); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Aplikasi Cendana</h1>
+      <p>Untuk karyawan Cendana Management. Masuk memakai email yang sudah didaftarkan perusahaan.</p>
+    </header>
+
+    <div class="kartu-grid">
+      <section class="kartu" aria-labelledby="android">
+        <h2 id="android">Android</h2>
+        <p>Unduh berkas APK, lalu pasang di ponsel.</p>
+        <ol>
+          <li>Ketuk Unduh APK di bawah.</li>
+          <li>Buka berkas yang terunduh.</li>
+          <li>Jika diminta, izinkan pemasangan dari sumber ini.</li>
+        </ol>
+        <span class="spasi"></span>
+        <a class="tombol" href="https://github.com/emanagementrecruitment-ekhy/cendana-unduh/releases/latest/download/Cendana-Management.apk">Unduh APK</a>
+      </section>
+
+      <section class="kartu" aria-labelledby="iphone">
+        <h2 id="iphone">iPhone</h2>
+        <p>Buka versi web, lalu simpan ke layar utama.</p>
+        <ol>
+          <li>Buka tautan di Safari.</li>
+          <li>Ketuk tombol Bagikan.</li>
+          <li>Pilih Tambah ke Layar Utama.</li>
+        </ol>
+        <span class="spasi"></span>
+        <a class="tombol" href="https://app.cendanamanagement.my.id">Buka aplikasi web</a>
+      </section>
+
+      <section class="kartu" aria-labelledby="laptop">
+        <h2 id="laptop">Laptop</h2>
+        <p>Gunakan Chrome, Edge, atau Opera.</p>
+        <ol>
+          <li>Buka aplikasi web.</li>
+          <li>Klik ikon Pasang di kolom alamat.</li>
+          <li>Aplikasi muncul seperti program biasa.</li>
+        </ol>
+        <span class="spasi"></span>
+        <a class="tombol sekunder" href="https://app.cendanamanagement.my.id">Buka aplikasi web</a>
+      </section>
+    </div>
+
+    <div class="info">
+      <p style="margin:0 0 8px"><strong>Bukan karyawan terdaftar?</strong> Aplikasi hanya bisa dipakai oleh email yang sudah didaftarkan. Hubungi admin Cendana untuk undangan.</p>
+      <p style="margin:0"><strong>Pastikan berkas asli.</strong> Sidik jari APK (SHA-256): <code>DBF46D469205AB72828748FC651CE51A67162A7F78DBC5BDEBC95B239E7FBE81</code></p>
+    </div>
+
+    <footer>Cendana Management</footer>
+  </main>
+</body>
+</html>
